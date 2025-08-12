@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CasaHaven - Student Homes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">Casa<span>Haven</span></div>
+  <nav>
+    <a href="#why">Why Us</a>
+    <a href="#listings">Listings</a>
+    <a href="#locations">Locations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content" data-aos="fade-up">
+    <h1>Your Cozy Student Home in Bangalore</h1>
+    <p>Comfort, style, and affordability in one place.</p>
+    <div class="search-bar">
+      <input type="text" placeholder="Area (e.g., Indiranagar)" />
+      <input type="number" placeholder="Max Budget ₹" />
+      <button>Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="why" class="section">
+  <h2 data-aos="fade-up">Why Choose CasaHaven?</h2>
+  <div class="card-container">
+    <div class="card" data-aos="zoom-in">
+      <h3>Student Friendly</h3>
+      <p>Flexible leases and roommate matching.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="100">
+      <h3>Prime Locations</h3>
+      <p>Live close to your college and social hubs.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="200">
+      <h3>Verified Spaces</h3>
+      <p>Safety and comfort, always guaranteed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Listings -->
+<section id="listings" class="section pale">
+  <h2 data-aos="fade-up">Featured Homes</h2>
+  <div class="listings-grid">
+    <div class="listing" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Room">
+      <h4>Indiranagar PG</h4>
+      <p>₹9,500/month</p>
+    </div>
+    <div class="listing" data-aos="fade-up" data-aos-delay="100">
+      <img src="https://images.unsplash.com/photo-1560448075-bb480a2e87c0" alt="Room">
+      <h4>Koramangala Apartment</h4>
+      <p>₹14,000/month</p>
+    </div>
+    <div class="listing" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://images.unsplash.com/photo-1598300056483-6c1f6f95df6e" alt="Room">
+      <h4>HSR Layout Studio</h4>
+      <p>₹8,000/month</p>
+    </div>
+  </div>
+</section>
+
+<!-- Locations -->
+<section id="locations" class="section">
+  <h2 data-aos="fade-up">Popular Areas</h2>
+  <div class="locations-grid">
+    <div class="location-card" data-aos="flip-left">Indiranagar</div>
+    <div class="location-card" data-aos="flip-left" data-aos-delay="100">Koramangala</div>
+    <div class="location-card" data-aos="flip-left" data-aos-delay="200">HSR Layout</div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section pale">
+  <h2 data-aos="fade-up">Get in Touch</h2>
+  <form data-aos="fade-up">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 CasaHaven. All Rights Reserved.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000 });
+</script>
+</body>
+</html>
